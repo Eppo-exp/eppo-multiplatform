@@ -1,5 +1,19 @@
 # python-sdk
 
+## 4.4.2
+
+### Patch Changes
+
+- [#410](https://github.com/Eppo-exp/eppo-multiplatform/pull/410) [`c080b7c`](https://github.com/Eppo-exp/eppo-multiplatform/commit/c080b7ceb5ec9bed6d1fde5f683836c565c4f1f2) Thanks [@dd-oleksii](https://github.com/dd-oleksii)! - Sanitize sdkKey from logs on non-200 responses.
+
+- [#447](https://github.com/Eppo-exp/eppo-multiplatform/pull/447) [`a514620`](https://github.com/Eppo-exp/eppo-multiplatform/commit/a5146203d494a9d1eaa6fb549013b9a0cc26495f) Thanks [@aarsilv](https://github.com/aarsilv)! - `eppo_core` now requires Rust 1.88.0 or newer. Python and Elixir builds from source need at least Rust 1.88.0.
+
+- [#446](https://github.com/Eppo-exp/eppo-multiplatform/pull/446) [`aae80a8`](https://github.com/Eppo-exp/eppo-multiplatform/commit/aae80a84b87cfe76b2697cfb36f2d65c7d35de84) Thanks [@aarsilv](https://github.com/aarsilv)! - Build the wheels with `rustls` 0.23.46 or later, `rustls-webpki` 0.103.16 or later, `tokio` 1.53.3 or later and `url` 2.5.9 or later, to fix security advisories.
+
+- [#422](https://github.com/Eppo-exp/eppo-multiplatform/pull/422) [`bee3e1c`](https://github.com/Eppo-exp/eppo-multiplatform/commit/bee3e1c7c22a862ad36315aaa91ff9fa9190c704) Thanks [@dd-oleksii](https://github.com/dd-oleksii)! - Update pyo3 from 0.27 to 0.29; pyo3 0.29 requires Rust 1.83. The final `eppo_core` requirement for this release is Rust 1.88.
+
+- [#447](https://github.com/Eppo-exp/eppo-multiplatform/pull/447) [`a514620`](https://github.com/Eppo-exp/eppo-multiplatform/commit/a5146203d494a9d1eaa6fb549013b9a0cc26495f) Thanks [@aarsilv](https://github.com/aarsilv)! - `eppo_core` now requires reqwest 0.12.16 or later in the 0.12 series and `webpki-roots` 1.0.12 or later in the 1.x series for its rustls TLS client. The root updates remove CAs that Mozilla no longer trusts for TLS.
+
 ## 4.4.1
 
 ### Patch Changes
