@@ -171,7 +171,8 @@ jobs:
           options: -v ${{ github.workspace }}:/io -w /io
           run: |
             set -ex
-            apk add py3-pip py3-virtualenv nodejs npm
+            # py3-virtualenv does not depend on py3-packaging, which it imports.
+            apk add py3-pip py3-virtualenv py3-packaging nodejs npm
             python3 -m virtualenv .venv
             source .venv/bin/activate
             pip install eppo-server-sdk --no-index --find-links dist --force-reinstall
@@ -189,7 +190,7 @@ jobs:
           distro: alpine_latest
           githubToken: ${{ github.token }}
           install: |
-            apk add py3-virtualenv nodejs npm
+            apk add py3-virtualenv py3-packaging nodejs npm
           run: |
             set -ex
             python3 -m virtualenv .venv
