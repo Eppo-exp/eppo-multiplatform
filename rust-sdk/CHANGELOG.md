@@ -1,5 +1,15 @@
 # rust-sdk
 
+## 5.3.0
+
+### Minor Changes
+
+- [#447](https://github.com/Eppo-exp/eppo-multiplatform/pull/447) [`a514620`](https://github.com/Eppo-exp/eppo-multiplatform/commit/a5146203d494a9d1eaa6fb549013b9a0cc26495f) Thanks [@aarsilv](https://github.com/aarsilv)! - Building the Rust SDK now requires Rust 1.88.0 or newer, matching `eppo_core` 11.0.0.
+
+### Patch Changes
+
+- [#410](https://github.com/Eppo-exp/eppo-multiplatform/pull/410) [`c080b7c`](https://github.com/Eppo-exp/eppo-multiplatform/commit/c080b7ceb5ec9bed6d1fde5f683836c565c4f1f2) Thanks [@dd-oleksii](https://github.com/dd-oleksii)! - Sanitize sdkKey from logs on non-200 responses.
+
 ## 5.2.1
 
 ### Patch Changes

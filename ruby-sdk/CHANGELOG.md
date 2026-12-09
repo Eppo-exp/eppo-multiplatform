@@ -1,5 +1,21 @@
 # ruby-sdk
 
+## 3.9.0
+
+### Minor Changes
+
+- [#447](https://github.com/Eppo-exp/eppo-multiplatform/pull/447) [`a514620`](https://github.com/Eppo-exp/eppo-multiplatform/commit/a5146203d494a9d1eaa6fb549013b9a0cc26495f) Thanks [@aarsilv](https://github.com/aarsilv)! - The locked dependencies for the Ruby native extension require Rust 1.88.0 or newer when building from source.
+
+### Patch Changes
+
+- [#420](https://github.com/Eppo-exp/eppo-multiplatform/pull/420) [`9c813d4`](https://github.com/Eppo-exp/eppo-multiplatform/commit/9c813d45679921d87b9142a454492c15c70a33c4) Thanks [@aarsilv](https://github.com/aarsilv)! - Update `serde_with` 3.20 → 3.21.
+
+- [#410](https://github.com/Eppo-exp/eppo-multiplatform/pull/410) [`c080b7c`](https://github.com/Eppo-exp/eppo-multiplatform/commit/c080b7ceb5ec9bed6d1fde5f683836c565c4f1f2) Thanks [@dd-oleksii](https://github.com/dd-oleksii)! - Sanitize sdkKey from logs on non-200 responses.
+
+- [#446](https://github.com/Eppo-exp/eppo-multiplatform/pull/446) [`aae80a8`](https://github.com/Eppo-exp/eppo-multiplatform/commit/aae80a84b87cfe76b2697cfb36f2d65c7d35de84) Thanks [@aarsilv](https://github.com/aarsilv)! - Update `rustls` 0.23.40 → 0.23.46, `rustls-webpki` 0.103.13 → 0.103.16, `webpki-roots` 1.0.7 → 1.0.10, `tokio` 1.52.3 → 1.53.3 and `url` 2.5.8 → 2.5.9 to fix security advisories.
+
+- [#447](https://github.com/Eppo-exp/eppo-multiplatform/pull/447) [`a514620`](https://github.com/Eppo-exp/eppo-multiplatform/commit/a5146203d494a9d1eaa6fb549013b9a0cc26495f) Thanks [@aarsilv](https://github.com/aarsilv)! - `eppo_core` now requires reqwest 0.12.16 or later in the 0.12 series and `webpki-roots` 1.0.12 or later in the 1.x series for its rustls TLS client. The root updates remove CAs that Mozilla no longer trusts for TLS.
+
 ## 3.8.0
 
 ### Minor Changes
