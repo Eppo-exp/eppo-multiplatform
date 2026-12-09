@@ -8,7 +8,7 @@ repository = "https://github.com/Eppo-exp/rust-sdk"
 license = "MIT"
 keywords = ["eppo", "feature-flags"]
 categories = ["config"]
-rust-version = "1.80.0"
+rust-version = "1.88.0"
 
 [dependencies]
 eppo_core = { version = "=10.0.0", path = "../eppo_core" }
