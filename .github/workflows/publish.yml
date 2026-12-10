@@ -62,9 +62,13 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: rustup update stable && rustup default stable
-      - run: cargo update eppo_core
+      # Without the version job's local patch, `cargo fetch` resolves the
+      # exact eppo_core pin from crates.io and updates stale SDK lockfiles.
+      # Other entries may change if Cargo needs different dependencies.
+      # `cargo update eppo_core` cannot match the local path entry in this case.
+      - run: cargo fetch
         working-directory: ruby-sdk
-      - run: cargo update eppo_core
+      - run: cargo fetch
         working-directory: elixir-sdk
       - name: Open pull request
         uses: peter-evans/create-pull-request@v8
