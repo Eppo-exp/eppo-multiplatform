@@ -240,6 +240,8 @@ dependencies = [
 [[package]]
 name = "eppo_core"
 version = "11.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "63cfdf758eb48339e82ba7f4c08929954a34a52e277303c180e4532ef789a04f"
 dependencies = [
  "base64",
  "chrono",
