@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ startsWith(github.ref_name, 'eppo_core@') || startsWith(github.ref_name, 'rust-sdk@') }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           submodules: true
       - uses: actions/setup-node@v6
@@ -60,7 +60,7 @@ jobs:
     if: ${{ startsWith(github.ref_name, 'eppo_core@') }}
     needs: publish
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - run: rustup update stable && rustup default stable
       # Without the version job's local patch, `cargo fetch` resolves the
       # exact eppo_core pin from crates.io and updates stale SDK lockfiles.
