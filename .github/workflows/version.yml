@@ -40,9 +40,12 @@ jobs:
       - name: Install cargo-edit
         run: cargo install cargo-edit@0.13.13
 
-      # So cargo-edit sees correct version of eppo_core inside nested workspaces
+      # So cargo-edit sees correct version of eppo_core inside nested workspaces.
+      # Skip it when eppo_core has no changeset. The override removes the crates.io
+      # entry from the SDK lockfiles, and only an eppo_core release restores it.
       - name: Override eppo_core
         run: |
+          grep -qE "^[\"']?eppo_core[\"']?:" .changeset/*.md || exit 0
           mkdir -p ~/.cargo/
           echo "[patch.crates-io.eppo_core]" >> "${CARGO_HOME:-$HOME/.cargo}/config.toml"
           echo "path = '$PWD/eppo_core'" >> "${CARGO_HOME:-$HOME/.cargo}/config.toml"
